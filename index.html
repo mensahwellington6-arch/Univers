@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d0d0f">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="description" content="Universe — Your entire university life. One universe.">
+  <title>Universe | Your University. Your World.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/src/auth.css">
+</head>
+<body class="auth-locked">
+  <div class="app-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="home" aria-label="UNIVERSE home">
+        <span class="brand-mark">Uni</span>
+        <span class="brand-name">Universe<span class="brand-period">.</span></span>
+      </a>
+
+      <div class="sidebar-profile">
+        <div class="avatar avatar-gold">U</div>
+        <div class="profile-copy">
+          <strong id="sidebarUserName">Welcome, Student</strong>
+          <span id="sidebarUniversity">Connect your university</span>
+        </div>
+        <span class="online-dot" title="Demo status"></span>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <p class="nav-label">WORKSPACE</p>
+        <button class="nav-item active" data-page="home"><span class="nav-icon">⌂</span> Overview</button>
+        <button class="nav-item" data-page="feed"><span class="nav-icon">◉</span> Universe Social <span class="nav-count">4</span></button>
+        <button class="nav-item" data-page="communities"><span class="nav-icon">♧</span> Communities</button>
+        <button class="nav-item" data-page="messages"><span class="nav-icon">✉</span> Messages</button>
+
+        <p class="nav-label">UNIVERSITY LIFE</p>
+        <button class="nav-item" data-page="academics"><span class="nav-icon">▤</span> Academics</button>
+        <button class="nav-item" data-page="events"><span class="nav-icon">▦</span> Events & Campus</button>
+        <button class="nav-item" data-page="research"><span class="nav-icon">⌕</span> Research</button>
+        <button class="nav-item" data-page="careers"><span class="nav-icon">↗</span> Careers</button>
+
+        <p class="nav-label">YOUR UNIVERSE</p>
+        <button class="nav-item" data-page="ai"><span class="nav-icon">✧</span> Universe AI <span class="ai-tag">AI</span></button>
+        <button class="nav-item" data-page="profile"><span class="nav-icon">◎</span> My Profile</button>
+        <button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span> Settings</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="upgrade-card">
+          <span class="upgrade-icon">✦</span>
+          <strong>Your world, connected.</strong>
+          <p>Discover opportunities across the tertiary community.</p>
+          <button class="text-button" data-page="communities">Explore communities →</button>
+        </div>
+        <div class="sidebar-footer">
+          <span>UNIVERSE © 2026</span>
+          <span class="version-label">DEMO v1.0</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN AREA -->
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menuToggle" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">
+          <span>UNIVERSE</span><span class="breadcrumb-slash">/</span>
+          <strong id="pageBreadcrumb">Overview</strong>
+        </div>
+        <div class="topbar-actions">
+          <label class="search-box">
+            <span>⌕</span>
+            <input type="search" id="globalSearch" placeholder="Search your universe..." aria-label="Search">
+            <kbd>⌘ K</kbd>
+          </label>
+          <button class="icon-button notification-button" id="notificationButton" aria-label="Notifications">
+            ♧<span class="notification-dot"></span>
+          </button>
+          <button class="topbar-avatar" id="topbarProfile" aria-label="Open profile">U</button>
+        </div>
+      </header>
+
+      <div class="page-container">
+
+        <!-- OVERVIEW PAGE -->
+        <section class="page active" id="page-home">
+          <div class="welcome-row">
+            <div>
+              <p class="eyebrow">YOUR CAMPUS. YOUR COMMUNITY. YOUR FUTURE.</p>
+              <h1>Welcome to your <span class="gold-text">Universe.</span></h1>
+              <p class="muted welcome-description">One place to connect, learn, discover and make the most of university life.</p>
+            </div>
+            <button class="primary-button" data-page="feed">Explore Universe <span>↗</span></button>
+          </div>
+
+          <div class="hero-banner">
+            <div class="hero-content">
+              <span class="hero-kicker"><span class="sparkle">✦</span> THE WORLD OF TERTIARY EDUCATION</span>
+              <h2>Your entire university life.<br><span>One universe.</span></h2>
+              <p>Connect with students, discover opportunities, build communities and unlock your potential — all in one place.</p>
+              <div class="hero-actions">
+                <button class="gold-button" data-page="communities">Discover communities <span>→</span></button>
+                <button class="hero-link" data-page="profile">Complete your profile</button>
+              </div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="orbit orbit-one"></div>
+              <div class="orbit orbit-two"></div>
+              <div class="orbit orbit-three"></div>
+              <div class="planet">U<span>✦</span></div>
+              <div class="orbit-dot dot-one"></div>
+              <div class="orbit-dot dot-two"></div>
+              <div class="orbit-dot dot-three"></div>
+            </div>
+          </div>
+
+          <div class="section-heading">
+            <div><p class="eyebrow">YOUR DASHBOARD</p><h2>Your university at a glance</h2></div>
+            <span class="subtle-label">DEMO OVERVIEW</span>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card">
+              <div class="stat-top"><span class="stat-icon purple">◉</span><span class="stat-change">Community</span></div>
+              <strong id="communityStat">0</strong>
+              <span class="stat-caption">Communities joined</span>
+            </article>
+            <article class="stat-card">
+              <div class="stat-top"><span class="stat-icon gold">▦</span><span class="stat-change">Discover</span></div>
+              <strong id="eventStat">3</strong>
+              <span class="stat-caption">Upcoming opportunities</span>
+            </article>
+            <article class="stat-card">
+              <div class="stat-top"><span class="stat-icon blue">✉</span><span class="stat-change">Connect</span></div>
+              <strong>12</strong>
+              <span class="stat-caption">Suggested connections</span>
+            </article>
+            <article class="stat-card">
+              <div class="stat-top"><span class="stat-icon green">✧</span><span class="stat-change">Learn</span></div>
+              <strong>24/7</strong>
+              <span class="stat-caption">Universe AI availability</span>
+            </article>
+          </div>
+
+          <div class="dashboard-grid">
+            <section class="content-panel feed-preview">
+              <div class="panel-heading">
+                <div><p class="eyebrow">WHAT'S HAPPENING</p><h3>From your universe</h3></div>
+                <button class="text-button" data-page="feed">View all →</button>
+              </div>
+              <div id="homeFeed" class="mini-feed"></div>
+            </section>
+
+            <section class="content-panel">
+              <div class="panel-heading">
+                <div><p class="eyebrow">DON'T MISS OUT</p><h3>Upcoming events</h3></div>
+                <button class="text-button" data-page="events">See all →</button>
+              </div>
+              <div class="event-list" id="homeEvents"></div>
+            </section>
+          </div>
+
+          <section class="connection-banner">
+            <div class="connection-symbol">◎</div>
+            <div>
+              <strong>Make this space yours.</strong>
+              <p>Connect your university to discover your campus community and institution-specific updates.</p>
+            </div>
+            <button class="secondary-button" id="connectUniversityButton">Connect university</button>
+          </section>
+        </section>
+
+        <!-- SOCIAL FEED PAGE -->
+        <section class="page" id="page-feed">
+          <div class="page-heading">
+            <div><p class="eyebrow">THE GLOBAL CAMPUS</p><h1>Universe <span class="gold-text">Social.</span></h1><p class="muted">Ideas, conversations and moments from across your university world.</p></div>
+            <button class="primary-button" id="openPostButton">＋ Create post</button>
+          </div>
+          <div class="social-layout">
+            <div class="social-main">
+              <div class="feed-tabs" role="tablist">
+                <button class="feed-tab active" data-feed="global">Global</button>
+                <button class="feed-tab" data-feed="university">My University</button>
+                <button class="feed-tab" data-feed="communities">Communities</button>
+              </div>
+              <div class="create-post-card">
+                <div class="avatar avatar-gold small-avatar">U</div>
+                <button class="post-prompt" id="postPrompt">Share something with your universe...</button>
+                <button class="post-photo-button" id="openPostButton2" aria-label="Create a post">＋</button>
+              </div>
+              <div id="socialFeed" class="social-feed"></div>
+            </div>
+            <aside class="social-aside">
+              <section class="content-panel">
+                <div class="panel-heading"><h3>Trending topics</h3><span class="trending-mark">↗</span></div>
+                <div class="trend-list">
+                  <div><span>01</span><strong>#CampusLife</strong><small>1.2k conversations</small></div>
+                  <div><span>02</span><strong>#StudyTogether</strong><small>846 conversations</small></div>
+                  <div><span>03</span><strong>#FutureLeaders</strong><small>623 conversations</small></div>
+                  <div><span>04</span><strong>#GhanaStudents</strong><small>418 conversations</small></div>
+                </div>
+              </section>
+              <section class="content-panel">
+                <div class="panel-heading"><h3>Suggested communities</h3></div>
+                <div id="suggestedCommunities" class="suggested-list"></div>
+                <button class="text-button full-width" data-page="communities">Explore all communities →</button>
+              </section>
+            </aside>
+          </div>
+        </section>
+
+        <!-- COMMUNITIES PAGE -->
+        <section class="page" id="page-communities">
+          <div class="page-heading">
+            <div><p class="eyebrow">FIND YOUR PEOPLE</p><h1>Communities<span class="gold-text">.</span></h1><p class="muted">Find people who share your interests, ambitions and passions.</p></div>
+          </div>
+          <div class="community-toolbar">
+            <div class="filter-tabs">
+              <button class="filter-tab active" data-category="All">All</button>
+              <button class="filter-tab" data-category="Academic">Academic</button>
+              <button class="filter-tab" data-category="Technology">Technology</button>
+              <button class="filter-tab" data-category="Creative">Creative</button>
+              <button class="filter-tab" data-category="Business">Business</button>
+            </div>
+          </div>
+          <div class="community-grid" id="communityGrid"></div>
+        </section>
+
+        <!-- MESSAGES PAGE -->
+        <section class="page" id="page-messages">
+          <div class="page-heading">
+            <div><p class="eyebrow">STAY CONNECTED</p><h1>Messages<span class="gold-text">.</span></h1><p class="muted">Your conversations, all in one place.</p></div>
+          </div>
+          <div class="empty-state large-empty">
+            <div class="empty-icon">✉</div>
+            <h2>Your conversations start here.</h2>
+            <p>Messaging is part of the UNIVERSE roadmap. This prototype does not send or receive real messages yet.</p>
+            <button class="secondary-button" data-page="communities">Find a community</button>
+          </div>
+        </section>
+
+        <!-- ACADEMICS PAGE -->
+        <section class="page" id="page-academics">
+          <div class="page-heading">
+            <div><p class="eyebrow">YOUR LEARNING JOURNEY</p><h1>Academics<span class="gold-text">.</span></h1><p class="muted">A future home for your academic life and progress.</p></div>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card"><span class="feature-icon">▤</span><h3>Courses & modules</h3><p>Keep your courses, lecture materials and learning resources together.</p><span class="coming-label">PLANNED FEATURE</span></article>
+            <article class="feature-card"><span class="feature-icon">◷</span><h3>Timetable</h3><p>Organise lectures, deadlines, examinations and study sessions.</p><span class="coming-label">PLANNED FEATURE</span></article>
+            <article class="feature-card"><span class="feature-icon">▥</span><h3>Academic progress</h3><p>Track your learning goals and academic milestones.</p><span class="coming-label">PLANNED FEATURE</span></article>
+            <article class="feature-card"><span class="feature-icon">▧</span><h3>Learning resources</h3><p>Discover materials and collaborate with other learners.</p><span class="coming-label">PLANNED FEATURE</span></article>
+          </div>
+          <p class="notice-text">Academic records and results are not connected in this prototype. Official records would require secure university integration and authorisation.</p>
+        </section>
+
+        <!-- EVENTS PAGE -->
+        <section class="page" id="page-events">
+          <div class="page-heading">
+            <div><p class="eyebrow">WHAT'S AROUND YOU</p><h1>Events & Campus<span class="gold-text">.</span></h1><p class="muted">Discover opportunities to learn, connect and experience campus life.</p></div>
+          </div>
+          <div class="events-grid" id="eventsGrid"></div>
+        </section>
+
+        <!-- RESEARCH PAGE -->
+        <section class="page" id="page-research">
+          <div class="page-heading">
+            <div><p class="eyebrow">IDEAS THAT MOVE THE WORLD</p><h1>Research<span class="gold-text">.</span></h1><p class="muted">A place for research discovery, collaboration and academic exchange.</p></div>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card"><span class="feature-icon">⌕</span><h3>Discover research</h3><p>Explore research topics, publications and academic interests.</p><span class="coming-label">PLANNED FEATURE</span></article>
+            <article class="feature-card"><span class="feature-icon">♧</span><h3>Find collaborators</h3><p>Connect with researchers and students working on related topics.</p><span class="coming-label">PLANNED FEATURE</span></article>
+            <article class="feature-card"><span class="feature-icon">▤</span><h3>Research projects</h3><p>Organise project information and share research progress.</p><span class="coming-label">PLANNED FEATURE</span></article>
+          </div>
+        </section>
+
+        <!-- CAREERS PAGE -->
+        <section class="page" id="page-careers">
+          <div class="page-heading">
+            <div><p class="eyebrow">BUILD WHAT COMES NEXT</p><h1>Careers<span class="gold-text">.</span></h1><p class="muted">Explore internships, professional development and career opportunities.</p></div>
+          </div>
+          <div class="career-hero">
+            <span class="career-icon">↗</span>
+            <h2>Your next opportunity could start here.</h2>
+            <p>UNIVERSE aims to connect students with employers, mentors, internships and career-building resources.</p>
+            <span class="coming-label">CAREER MARKETPLACE — PLANNED</span>
+          </div>
+        </section>
+
+        <!-- AI PAGE -->
+        <section class="page" id="page-ai">
+          <div class="page-heading">
+            <div><p class="eyebrow">INTELLIGENCE FOR YOUR JOURNEY</p><h1>Universe <span class="gold-text">AI.</span></h1><p class="muted">An intelligent assistant designed around university life.</p></div>
+          </div>
+          <div class="ai-shell">
+            <div class="ai-header"><div class="ai-orb">✧</div><div><strong>Universe AI</strong><span>Prototype assistant · Demo responses only</span></div><span class="ai-status">● DEMO</span></div>
+            <div class="ai-messages" id="aiMessages">
+              <div class="ai-message assistant-message"><span class="message-avatar">✧</span><div><strong>Universe AI</strong><p>Hello! I'm your UNIVERSE assistant prototype. I can demonstrate how an academic and campus assistant might interact with you. What would you like to explore?</p></div></div>
+            </div>
+            <div class="ai-suggestions">
+              <button class="suggestion-chip">Help me plan my studies</button>
+              <button class="suggestion-chip">How can I find a community?</button>
+              <button class="suggestion-chip">Give me career advice</button>
+            </div>
+            <form class="ai-input-row" id="aiForm"><input id="aiInput" type="text" placeholder="Ask Universe AI something..." autocomplete="off"><button class="primary-button" type="submit">Send ↑</button></form>
+            <p class="ai-disclaimer">This is a local demonstration, not a connected AI service. Do not enter private, sensitive or confidential information.</p>
+          </div>
+        </section>
+
+        <!-- PROFILE PAGE -->
+        <section class="page" id="page-profile">
+          <div class="page-heading">
+            <div><p class="eyebrow">YOUR DIGITAL IDENTITY</p><h1>My Profile<span class="gold-text">.</span></h1><p class="muted">Introduce yourself to your university world.</p></div>
+          </div>
+          <div class="profile-card">
+            <div class="profile-cover"></div>
+            <div class="profile-details">
+              <div class="avatar avatar-gold profile-large-avatar" id="profileAvatar">U</div>
+              <div class="profile-name-row"><div><h2 id="profileDisplayName">UNIVERSE Student</h2><p id="profileDisplayRole">Student · University not connected</p></div><span class="verification-pill">DEMO PROFILE</span></div>
+              <p id="profileBio" class="profile-bio">Your story in the university universe starts here.</p>
+              <button class="secondary-button" id="editProfileButton">Edit profile</button>
+            </div>
+          </div>
+          <div class="content-panel profile-info-panel"><h3>Profile information</h3><div class="profile-info-grid"><div><span>Display name</span><strong id="infoName">UNIVERSE Student</strong></div><div><span>Role</span><strong id="infoRole">Student</strong></div><div><span>University</span><strong id="infoUniversity">Not connected</strong></div><div><span>Programme</span><strong id="infoProgramme">Not added</strong></div></div></div>
+        </section>
+
+        <!-- SETTINGS PAGE -->
+        <section class="page" id="page-settings">
+          <div class="page-heading">
+            <div><p class="eyebrow">MAKE IT YOURS</p><h1>Settings<span class="gold-text">.</span></h1><p class="muted">Personalise your UNIVERSE experience.</p></div>
+          </div>
+          <div class="settings-layout">
+            <section class="content-panel settings-panel">
+              <div class="settings-heading"><span class="settings-icon">◎</span><div><h3>Account</h3><p id="accountEmail">Signed in</p></div></div>
+              <div class="setting-row"><div><strong>Signed in securely</strong><small>Sign out to switch accounts or protect a shared device.</small></div><button class="secondary-button" id="signOutButton" type="button">Sign out</button></div>
+            </section>
+            <section class="content-panel settings-panel">
+              <div class="settings-heading"><span class="settings-icon">◐</span><div><h3>Appearance</h3><p>Choose how UNIVERSE looks on your device.</p></div></div>
+              <div class="theme-options">
+                <button class="theme-option selected" data-theme-choice="dark"><span class="theme-preview dark-preview"><i></i><i></i><i></i></span><span><strong>Dark Gold Luxury</strong><small>Elegant, premium and immersive</small></span><span class="theme-check">✓</span></button>
+                <button class="theme-option" data-theme-choice="light"><span class="theme-preview light-preview"><i></i><i></i><i></i></span><span><strong>Clean White</strong><small>Bright, minimal and professional</small></span><span class="theme-check">✓</span></button>
+              </div>
+            </section>
+            <section class="content-panel settings-panel">
+              <div class="settings-heading"><span class="settings-icon">◎</span><div><h3>University connection</h3><p>Manage your institution details.</p></div></div>
+              <div class="setting-row"><div><strong id="settingsUniversityName">No university connected</strong><small>Institutional access is not verified in this demo.</small></div><button class="secondary-button" id="settingsConnectButton">Connect</button></div>
+            </section>
+            <section class="content-panel settings-panel">
+              <div class="settings-heading"><span class="settings-icon">♧</span><div><h3>Privacy & security</h3><p>Important information about this prototype.</p></div></div>
+              <p class="notice-text">Your sign-in is handled by secure Nhost authentication. Posts, communities and profile details are still stored only in this browser until the database is connected, and university verification is not active yet. Do not enter student ID numbers or confidential information.</p>
+            </section>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- POST MODAL -->
+  <div class="modal-backdrop" id="postModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="postModalTitle">
+      <div class="modal-heading"><div><p class="eyebrow">SHARE WITH YOUR WORLD</p><h2 id="postModalTitle">Create a post</h2></div><button class="close-button" data-close="postModal" aria-label="Close">×</button></div>
+      <form id="postForm">
+        <label class="form-label" for="postText">What's on your mind?</label>
+        <textarea id="postText" rows="5" maxlength="500" placeholder="Share an idea, achievement or moment..." required></textarea>
+        <div class="form-footer"><span class="form-hint">Be respectful. Build your community.</span><button class="primary-button" type="submit">Publish post ↗</button></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- UNIVERSITY MODAL -->
+  <div class="modal-backdrop" id="universityModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="universityModalTitle">
+      <div class="modal-heading"><div><p class="eyebrow">YOUR CAMPUS IDENTITY</p><h2 id="universityModalTitle">Connect your university</h2></div><button class="close-button" data-close="universityModal" aria-label="Close">×</button></div>
+      <p class="modal-description">Tell us which institution you belong to. This demo saves your request locally; it does not contact or verify your university.</p>
+      <form id="universityForm">
+        <label class="form-label" for="userRole">Your role</label>
+        <select id="userRole" required>
+          <option value="Student">Student</option>
+          <option value="Lecturer / Faculty">Lecturer / Faculty</option>
+          <option value="University administrator">University administrator</option>
+          <option value="Researcher">Researcher</option>
+          <option value="Professional staff">Professional staff</option>
+          <option value="University partner">University partner</option>
+          <option value="Alumnus / Alumna">Alumnus / Alumna</option>
+        </select>
+        <label class="form-label" for="universitySelect">University or institution</label>
+        <select id="universitySelect" required>
+          <option value="">Select your institution</option>
+          <option>University of Ghana</option>
+          <option>Kwame Nkrumah University of Science and Technology</option>
+          <option>University of Cape Coast</option>
+          <option>University for Development Studies</option>
+          <option>University of Education, Winneba</option>
+          <option>University of Professional Studies, Accra</option>
+          <option>Ghana Institute of Management and Public Administration</option>
+          <option>University of Mines and Technology</option>
+          <option>Other / Not listed</option>
+        </select>
+        <label class="form-label" for="programmeInput">Department or programme <span class="optional-label">Optional</span></label>
+        <input id="programmeInput" type="text" placeholder="e.g. Computer Science">
+        <label class="form-label" for="displayNameInput">Display name</label>
+        <input id="displayNameInput" type="text" maxlength="50" placeholder="How should people see you?" required>
+        <div class="form-footer"><span class="form-hint">Demo request only</span><button class="primary-button" type="submit">Save details ↗</button></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- PROFILE EDIT MODAL -->
+  <div class="modal-backdrop" id="profileModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle">
+      <div class="modal-heading"><div><p class="eyebrow">YOUR IDENTITY</p><h2 id="profileModalTitle">Edit profile</h2></div><button class="close-button" data-close="profileModal" aria-label="Close">×</button></div>
+      <form id="profileForm">
+        <label class="form-label" for="editName">Display name</label>
+        <input id="editName" type="text" maxlength="50" required>
+        <label class="form-label" for="editBio">About you</label>
+        <textarea id="editBio" rows="4" maxlength="240" placeholder="Tell your university world a little about yourself..."></textarea>
+        <div class="form-footer"><span class="form-hint">Saved in this browser only</span><button class="primary-button" type="submit">Save profile</button></div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
+Put your index.html, styles.css and app.js in this folder, then run: npm run merge
